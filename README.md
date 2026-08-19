@@ -1,10 +1,12 @@
+
+
 # Mean-Variance-Hedging
 
 This repository is an exploration of mean-variance hedging in discrete time, in particular the Deep Hedging strategy from **Hans Buehler, Lukas Gonon, Josef Teichmann, and Ben Wood.Deep Hedging. 2018** and the dynamic programming hedging approach from **Černý, Aleš, Dynamic Programming and Mean-Variance Hedging in Discrete Time (October 1, 2003)**
 
 Jupyter Notebooks are available in the `examples/` folder, and also accessible online in Google Colab (listed below)
 
-To run the examples locally, ensure that all dependencies are installed by running `pip install -r requirements.txt`, and ensure that the `mean_variance_hedge` folder is used as a directory for the corresponding utilities and functions to be used.
+To run the examples locally, ensure that all dependencies are installed by running `pip install -r requirements.txt`, and ensure that the `mean_variance_hedge` folder is used as a directory for the corresponding utilities and functions to be used. Run the notebooks from the repository root so that `mean_variance_hedge` can be imported.
 
 Documentation on how to use the functions within `mean_variance_hedge` is available at : [https://chrischia06.github.io/Mean-Variance-Hedging/mean_variance_hedge/](https://chrischia06.github.io/Mean-Variance-Hedging/mean_variance_hedge/)
 
@@ -62,4 +64,3 @@ Deep Hedging in a Rough Bergomi setting
 + And code from: [https://github.com/ryanmccrickerd/rough_bergomi](https://github.com/ryanmccrickerd/rough_bergomi)
 
 **Blanka  Horvath,  Josef  Teichmann,  and  Zan  Zuric.Deep  Hedging  underRough Volatility. 2021. arXiv:2102.01962 [q-fin.CP]**
-
